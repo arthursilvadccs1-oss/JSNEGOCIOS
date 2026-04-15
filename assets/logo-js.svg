@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 190" role="img" aria-labelledby="title desc">
+  <title id="title">JS Empreendimentos &amp; Soluções Imobiliárias</title>
+  <desc id="desc">Marca com monograma JS em verde e assinatura institucional.</desc>
+  <rect width="420" height="190" rx="28" fill="#ffffff"/>
+  <circle cx="210" cy="95" r="76" fill="#f2f5f2"/>
+  <text x="210" y="92" text-anchor="middle" font-size="90" font-weight="700" fill="#1d5a35" font-family="Cormorant Garamond, Georgia, serif">JS</text>
+  <text x="210" y="127" text-anchor="middle" font-size="22" font-weight="700" fill="#1a231e" font-family="Manrope, Arial, sans-serif" letter-spacing="2">EMPREENDIMENTOS</text>
+  <text x="210" y="149" text-anchor="middle" font-size="13" font-weight="600" fill="#4c5d52" font-family="Manrope, Arial, sans-serif" letter-spacing="1.8">&amp; SOLUÇÕES IMOBILIÁRIAS</text>
+  <text x="210" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#1d5a35" font-family="Manrope, Arial, sans-serif" letter-spacing="2">CRECI 46.136/GO</text>
+</svg>
